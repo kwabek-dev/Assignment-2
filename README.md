@@ -2,3 +2,8 @@
 MAIN MENU FOR BOTH SINGLY LINKED LIST AND STACK 
 
 <img width="243" height="85" alt="Screenshot 2025-10-08 at 12 22 11 PM" src="https://github.com/user-attachments/assets/fa2a206a-63f8-46e1-95c4-a4d3850275d2" />
+
+Singly linked list menu option 1
+
+<img width="274" height="59" alt="Screenshot 2025-10-08 at 12 34 30 PM" src="https://github.com/user-attachments/assets/2779e9da-3924-4233-8113-21d017b464e6" />
+

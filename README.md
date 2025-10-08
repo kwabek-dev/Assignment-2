@@ -14,3 +14,13 @@ Singly linked list menu option 1
 print list under option 1
 
 <img width="201" height="36" alt="Screenshot 2025-10-08 at 12 36 24 PM" src="https://github.com/user-attachments/assets/95fb413a-dfc0-4204-a2ef-9f413e673e8c" />
+
+Singly linked list menu option 2
+
+<img width="258" height="52" alt="Screenshot 2025-10-08 at 1 09 26 PM" src="https://github.com/user-attachments/assets/58978fbb-85e9-4e4c-9e68-14f1c908f508" />
+
+print list under option 2
+
+<img width="204" height="40" alt="Screenshot 2025-10-08 at 1 09 47 PM" src="https://github.com/user-attachments/assets/0bacbc7b-54d7-47e7-96dd-e7d5de2b866d" />
+
+

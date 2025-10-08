@@ -87,4 +87,30 @@ print list under option 10
 
 <img width="204" height="42" alt="Screenshot 2025-10-08 at 1 39 14 PM" src="https://github.com/user-attachments/assets/0fd38be9-56b3-4e16-83d8-38db344bc5d8" />
 
+STACK MAIN MENU
 
+<img width="200" height="167" alt="Screenshot 2025-10-08 at 1 41 41 PM" src="https://github.com/user-attachments/assets/ae042aed-2d05-43d0-bf87-09ec28ac4a7d" />
+
+Stack menu option 1
+
+<img width="221" height="62" alt="Screenshot 2025-10-08 at 1 44 06 PM" src="https://github.com/user-attachments/assets/3ab2fa02-2acc-403c-9974-387830dc98d4" />
+
+Stack menu option 2
+
+<img width="196" height="38" alt="Screenshot 2025-10-08 at 1 45 27 PM" src="https://github.com/user-attachments/assets/b12f1a1e-9efb-4543-981c-fdbc75677e3f" />
+
+Stack menu option 3
+
+<img width="192" height="38" alt="Screenshot 2025-10-08 at 1 46 34 PM" src="https://github.com/user-attachments/assets/832fc42f-9418-4514-a251-72cdc3350df2" />
+
+Stack menu option 4
+
+<img width="195" height="37" alt="Screenshot 2025-10-08 at 1 49 00 PM" src="https://github.com/user-attachments/assets/87bd37b0-c679-48ef-b6ae-d772bd94925d" />
+
+Stack menu option 5
+
+<img width="200" height="43" alt="Screenshot 2025-10-08 at 1 49 44 PM" src="https://github.com/user-attachments/assets/a7b222b0-4e82-466d-970e-70ca66f952eb" />
+
+Stack menu option 6
+
+<img width="212" height="42" alt="Screenshot 2025-10-08 at 1 50 33 PM" src="https://github.com/user-attachments/assets/30b0e2b3-63ac-4e37-b5c8-974b0150cc98" />

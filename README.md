@@ -23,4 +23,10 @@ print list under option 2
 
 <img width="204" height="40" alt="Screenshot 2025-10-08 at 1 09 47 PM" src="https://github.com/user-attachments/assets/0bacbc7b-54d7-47e7-96dd-e7d5de2b866d" />
 
+Singly linked list menu option 3
 
+<img width="198" height="38" alt="Screenshot 2025-10-08 at 1 17 45 PM" src="https://github.com/user-attachments/assets/7ecb328d-5191-4f1e-a173-bd656178edd0" />
+
+print list under option 3
+
+<img width="198" height="37" alt="Screenshot 2025-10-08 at 1 17 58 PM" src="https://github.com/user-attachments/assets/47247fb0-bd0e-4240-912d-b0f85c1b9278" />

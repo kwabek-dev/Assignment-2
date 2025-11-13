@@ -108,7 +108,6 @@ Stack menu option 4
 <img width="195" height="37" alt="Screenshot 2025-10-08 at 1 49 00 PM" src="https://github.com/user-attachments/assets/87bd37b0-c679-48ef-b6ae-d772bd94925d" />
 
 Stack menu option 5
-
 <img width="200" height="43" alt="Screenshot 2025-10-08 at 1 49 44 PM" src="https://github.com/user-attachments/assets/a7b222b0-4e82-466d-970e-70ca66f952eb" />
 
 Stack menu option 6
